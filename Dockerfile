@@ -1,7 +1,7 @@
 FROM debian:trixie-slim
 
 LABEL org.opencontainers.image.authors="nodiaque-github@abinemail.com"
-LABEL org.opencontainers.image.source="https://github.com/nodiaque/docker-steamcmd-server"
+LABEL org.opencontainers.image.source="https://github.com/nodiaque/debian-baseimage/"
 
 RUN  echo "deb http://deb.debian.org/debian trixie contrib non-free non-free-firmware" >> /etc/apt/sources.list && \
 	apt-get update && apt-get -y upgrade && \
